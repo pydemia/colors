@@ -11,7 +11,7 @@ Colors는 콘셉트, 사진·이미지, 이야기 레시피, 하나 이상의 �
 
 ## 실행
 
-Node.js 24와 pnpm 10.34.5를 사용합니다.
+Node.js 26과 pnpm 10.34.5를 사용합니다.
 
 ```bash
 pnpm install --frozen-lockfile
